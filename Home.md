@@ -1,2 +1,2 @@
 Welcome to the empirical_yield_model wiki!  
-[Scratch](https://docs.google.com/document/d/15X137C2dTUYVSVdDifv-xaaGyLXPr3KkraAfJPxQLWg/edit?usp=sharing)
+[Scratch](https://docs.google.com/a/illinois.edu/document/d/1tqTLHzATXMk5c6NZO8MAxcteMtNHD0wDOmnOatinb0E/edit?usp=sharing)
